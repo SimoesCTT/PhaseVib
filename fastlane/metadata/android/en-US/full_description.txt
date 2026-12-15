@@ -1,19 +1,21 @@
-A phase-domain co-processor for the phone's motion sensors.
+PhaseVib -- Phase: Is it in sync?
 
-PhaseVib reads the gyroscope and accelerometer at maximum rate and runs a
-phase-domain analysis pipeline in parallel with the sensor stream. It
-displays the Kuramoto order parameter r and mean pairwise phase coherence,
-updated continuously while the sensors stream.
+A phone vibration and bearing-health check. Put the phone firmly on a
+machine housing, tap Start, and get a plain 0-100 health score with a
+green / yellow / red band, plus the phase metrics behind it: live Kuramoto
+order parameter r and mean pairwise phase coherence from the gyroscope.
 
 Features:
-* Reads gyroscope and accelerometer at 200 Hz
-* Rolling 512-sample buffer, phase pipeline every 128 samples
-* Live Kuramoto order parameter r
-* Live mean pairwise phase coherence
-* CPU time comparison: FFT pipeline vs phase pipeline
-* Raw data export as CSV
-* No INTERNET permission
+* Green/yellow/red vibration health score with RMS and crest factor
+* Live Kuramoto order parameter r and phase coherence
+* Live gyro plot, FFT-vs-phase CPU-time comparison
+* Sampling requested at 200 Hz (device may deliver less; measured rate shown)
+* CSV export of buffered samples
+* No permissions at all: no INTERNET, no location, no account, no ads
 
-Research and educational tool. Uses the Android sensor API only.
+The score is a relative, same-setup comparison -- most useful on the same
+machine, in the same spot, over time. It is not a certified machinery
+diagnosis or an ISO severity rating, and must not be the sole basis for
+safety decisions.
 
 License: GPL-3.0-or-later

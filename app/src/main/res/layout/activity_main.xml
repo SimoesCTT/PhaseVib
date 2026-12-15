@@ -22,7 +22,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Gyro phase co-processor"
+            android:text="Phase — Is it in sync? Vibration &amp; bearing check"
             android:textSize="12sp"
             android:textColor="@color/text_dim"
             android:layout_marginBottom="20dp" />
@@ -57,6 +57,44 @@
             android:layout_height="wrap_content"
             android:text="Export CSV"
             android:enabled="false"
+            android:layout_marginBottom="20dp" />
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="VIBRATION HEALTH SCORE"
+            android:textSize="11sp"
+            android:textColor="@color/text_dim"
+            android:letterSpacing="0.15"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:id="@+id/txtHealthScore"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="--"
+            android:textSize="48sp"
+            android:textColor="@color/accent"
+            android:fontFamily="monospace"
+            android:layout_marginBottom="2dp" />
+
+        <TextView
+            android:id="@+id/txtHealthBand"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tap Start with the phone firm on the machine"
+            android:textSize="16sp"
+            android:textColor="@color/text"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:id="@+id/txtHealthDetail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Green = smooth · yellow = check/monitor · red = rough, inspect. A relative phone reading, not a certified diagnosis."
+            android:textSize="12sp"
+            android:textColor="@color/text_dim"
             android:layout_marginBottom="20dp" />
 
         <TextView
@@ -166,7 +204,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="ACCELEROMETER PREVIEW"
+            android:text="GYROSCOPE PREVIEW"
             android:textSize="11sp"
             android:textColor="@color/text_dim"
             android:letterSpacing="0.15"
@@ -181,7 +219,7 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Research and educational tool. Sensors only — no network, no permissions."
+            android:text="Relative phone reading only — not a certified machinery diagnosis. No network, no permissions."
             android:textSize="10sp"
             android:textColor="@color/text_dim"
             android:layout_marginBottom="24dp" />

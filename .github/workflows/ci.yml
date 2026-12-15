@@ -16,8 +16,8 @@ jobs:
           cache: gradle
       # ubuntu-latest runner ships the Android SDK (setup-android@v3 failed in CI)
       - run: chmod +x gradlew
-      - name: Build debug APK
-        run: ./gradlew assembleDebug --stacktrace
+      - name: Unit tests + build debug APK
+        run: ./gradlew testDebugUnitTest assembleDebug --stacktrace
       - uses: actions/upload-artifact@v4
         with:
           name: debug-apk

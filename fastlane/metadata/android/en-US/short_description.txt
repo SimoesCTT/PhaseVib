@@ -1,1 +1,1 @@
-Live phase analysis of phone gyro and accelerometer. No network, no ads.
+Is it in sync? Phone vibration & bearing health score. No permissions.

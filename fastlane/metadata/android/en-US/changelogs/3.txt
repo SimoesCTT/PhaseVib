@@ -1,0 +1,5 @@
+Version 1.4
+* New vibration health score: 0-100, green/yellow/red, with guidance
+* Sampling now requested at 200 Hz; measured gyro rate shown
+* CSV export uses an honest sample index (no invented timestamps)
+* Unit tests for the health-score logic
