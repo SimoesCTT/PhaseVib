@@ -1,5 +1,11 @@
 # PhaseVib — Phase: Is it in sync?
 
+
+<!-- payhip-funnel -->
+> **▶ Get PhaseVib ready to use:** [Buy on Payhip — instant download](https://payhip.com/b/LoKg2?utm_source=github&utm_medium=readme&utm_campaign=PhaseVib) · Support: amexsimoes@gmail.com
+> Prefer building from source? This repo has you covered — see the install/build docs below.
+<!-- /payhip-funnel -->
+
 **A phone vibration and bearing-health check, first. A phase-analysis
 instrument, second.**
 
